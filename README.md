@@ -2,9 +2,9 @@
 
 An open dataset of **1,449 home service prices** from named public sources in **21 Saudi cities and regions**, covering **67 services**: plumbing, electrical work, AC repair and cleaning, painting, moving, home cleaning, tailoring, cakes, wedding kosha, henna, tent hire, personal training and more.
 
-- **Home page for the data:** https://laqeeni.sa/en/data/ (Arabic: https://laqeeni.sa/data/)
-- **Permanent copy and citation (DOI):** https://doi.org/10.5281/zenodo.25126064
-- **Also on Kaggle:** https://www.kaggle.com/datasets/laqeeni/saudi-home-service-prices-2026-2027
+- **Home page for the data:** <https://laqeeni.sa/en/data/> (Arabic: <https://laqeeni.sa/data/>)
+- **Permanent copy and citation (DOI):** <https://doi.org/10.5281/zenodo.25126064>
+- **Also on Kaggle:** <https://www.kaggle.com/datasets/laqeeni/saudi-home-service-prices-2026-2027>
 - **Publisher:** [Laqeeni](https://laqeeni.sa/en/), a free directory of local businesses in Saudi Arabia
 
 ## What's in the file
@@ -30,6 +30,6 @@ These are not Laqeeni's prices. Laqeeni does not set prices or take commission; 
 
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): free to use, share and adapt, with credit.
 
-> Abdullah, H. & Joseph, C. (2026). *Saudi Home Service Prices 2026–2027 (Laqeeni Price Index, v1)* [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25126064
+> Abdullah, H. & Joseph, C. (2026). *Saudi Home Service Prices 2026–2027 (Laqeeni Price Index, v1)* [Data set]. Zenodo. <https://doi.org/10.5281/zenodo.25126064>
 
 Questions or corrections: hello@laqeeni.net
